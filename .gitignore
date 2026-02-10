@@ -1,0 +1,10 @@
+# Python / Environment
+.env
+.venv/
+
+# Ignore all contents inside sample_data
+sample_data/**/*
+
+# ...BUT do not ignore .gitkeep files (this preserves the folders)
+!sample_data/**/
+!sample_data/**/.gitkeep
